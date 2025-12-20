@@ -353,7 +353,7 @@ Standard Assembly (No BOF):         BOF Execute-Assembly:
 
 ### Load Script
 ```
-Cobalt Strike → Script Manager → Load → execute_assembly.cna
+Cobalt Strike → Script Manager → Load → BOF_ExecuteAssembly.cna
 ```
 
 ### Configure
