@@ -311,7 +311,7 @@ Standard Assembly (No BOF):         BOF Execute-Assembly:
 | **Indirect Syscalls** | Userland API hooks (EDR/AV) |
 | **Draugr Stack Spoofing** | Call stack inspection tools |
 | **AMSI Patch/HWBP** | .NET assembly scanning |
-| **ETW Patching** | Event-based monitoring (ETW-TI) |
+| **ETW Patching** | Event-based monitoring  |
 | **Proxy DLL Loading** | LoadLibrary stackframe monitoring |
 | **Named Pipe Malleable** | Pipe monitoring |
 | **Custom AppDomain** | Default AppDomain monitoring |
