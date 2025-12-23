@@ -1304,8 +1304,8 @@ void go(char *args, int alen) {
         }
 	}
 
-	if(Config.AmsiEvasion == AMSI_PATCH) {
-		if(!RestoreAmsi(pAmsi)) {
+	if(Config.EtwEvasion == ETW_PATCH_NTDLL) {
+		if(!RestoreEtw()) {
 			BeaconPrintf(CALLBACK_ERROR, "Can't restore original content of NTDLL!NtTraceEvent !");
 		}
         /*
